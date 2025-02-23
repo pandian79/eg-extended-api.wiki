@@ -109,4 +109,4 @@ Currently, there are no specific rate limits implemented for this API. Restricti
 - 23 Feb 25 Updated endpoint URL to `/{version}/eg/orchestration/showcomponents/groupByExternalAgent`
 - 23 Feb 25 Modified response format to group components by external agent, including agent details and component count
 
-For any issues or further assistance, please contact raise a issue ticket in GitHub.
+For any issues or further assistance, please contact raise a issue ticket in GitHub. Pls note that this is not an official project of eG Innovations
