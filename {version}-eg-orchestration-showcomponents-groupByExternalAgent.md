@@ -38,8 +38,8 @@ Retrieves information about components managed by eG Manager, grouped by externa
 ```
 curl --insecure --location "https://192.168.1.48:7077/eg-extended-api/7.2/eg/orchestration/showcomponents/groupByExternalAgent" \
 --header "managerurl: https://192.168.1.48:7077" \
---header "user: admin" \
---header "pwd: UEBzc3cwcmQ=" \
+--header "user: adminuser1" \
+--header "pwd: base64-encoded-password" \
 --header "Content-Type: application/json" \
 --data "{\"componenttype\": \"ALL\"}"
 ```
