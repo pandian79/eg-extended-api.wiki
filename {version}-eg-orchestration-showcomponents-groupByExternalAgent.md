@@ -34,6 +34,17 @@ Retrieves information about components managed by eG Manager, grouped by externa
 }
 ```
 
+**Example cURL Command:**
+```
+curl --insecure --location "https://192.168.1.48:7077/eg-extended-api/7.2/eg/orchestration/showcomponents/groupByExternalAgent" \
+--header "managerurl: https://192.168.1.48:7077" \
+--header "user: admin" \
+--header "pwd: UEBzc3cwcmQ=" \
+--header "Content-Type: application/json" \
+--data "{\"componenttype\": \"ALL\"}"
+```
+
+
 **Response:**
 - **Status Code:** 200 OK
 - **Content Type:** application/json
