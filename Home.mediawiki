@@ -1,0 +1,35 @@
+= Welcome to the eg-extended-api wiki! =
+
+This project provides additional API calls for eG Enterprise Suite, the IT monitoring solution by eG Innovations. These APIs are developed for automation purposes based on user feedback. Please note that this is not officially developed or supported by eG Innovations.
+
+== Orchestration API ==
+
+=== Group Components by External Agent ===
+'''Endpoint:''' /{version}/eg/orchestration/showcomponents/groupByExternalAgent
+
+This API retrieves information about components managed by eG Manager, grouped by external agent. It allows users to:
+
+* Obtain a comprehensive list of monitored components
+* View components organized by their associated external agents
+* Access detailed information about each component and agent
+
+For detailed usage instructions and examples, please refer to the [[API Documentation]] page.
+
+== Getting Started ==
+
+To begin using the eg-extended-api:
+
+# Ensure you have access to an eG Enterprise installation
+# Review the [[Installation Guide]] for setup instructions
+# Consult the [[API Documentation]] for endpoint details and usage examples
+
+== Contributing ==
+
+We welcome contributions to improve and expand this project. Please see our [[Contributing Guidelines]] for more information on how to get involved.
+
+== Support ==
+
+While this project is not officially supported by eG Innovations, we strive to maintain and improve it. For issues, questions, or feature requests, please use the [[GitHub Issues]] page.
+
+[[Category:API]]
+[[Category:Documentation]]
