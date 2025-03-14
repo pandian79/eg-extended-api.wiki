@@ -1,6 +1,6 @@
 = Welcome to the eg-extended-api wiki! =
 
-This project provides additional API calls for eG Enterprise Suite, the IT monitoring solution by eG Innovations. These APIs are developed for automation purposes based on user feedback. Please note that this is not officially developed or supported by eG Innovations.
+This project provides additional API calls for eG Innovations - eG Enterprise Suite, the IT monitoring solution by eG Innovations. These APIs are developed for automation purposes based on user feedback. Please note that this is not officially developed or supported by eG Innovations.
 
 == Orchestration API ==
 
@@ -17,7 +17,7 @@ For detailed usage instructions and examples, please refer to the [[eg orchestra
 
 == Analytics API ==
 
-=== Group Components by External Agent ===
+=== Compute percentile with filters ===
 '''Endpoint:''' /{version}/eg/analytics/capacity/percentile
 
 This API retrieves the percentile of the preferred metrics of a test of a component managed by eG Manager, filtered by:
