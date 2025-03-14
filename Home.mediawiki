@@ -35,6 +35,14 @@ This API retrieves the percentile of the preferred metrics of a test of a compon
 
 For detailed usage instructions and examples, please refer to the [[eg analytics capacity percentile]] page.
 
+=== getHistoricalData with better JSON Object ===
+'''Endpoint:''' /{version}/eg/analytics/getHistoricalData
+
+This API retrieves the output eG manager's /eg/analytics/getHistoricalData REST API endpoint, but change the output JSON format to a flat format.
+
+
+For detailed usage instructions and examples, please refer to the [[eg analytics getHistoricalData]] page.
+
 == Getting Started ==
 
 To begin using the eg-extended-api:
