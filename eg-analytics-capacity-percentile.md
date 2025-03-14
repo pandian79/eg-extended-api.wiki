@@ -1,4 +1,4 @@
-# eG Innovations Extended API Documentation - computing percentile metrics for all components managed in eG Enterprise Suite
+# Computing percentile metrics for all components managed in eG Enterprise Suite
 
 ## Overview
 This API provides extended functionality for eG Innovations orchestration, allowing users to retrieve percentile of the selected metric(s) of all the components information from eG Manager, filtered by dates, hours, minutes and days. This can be used to check the capacity utilization of the components during work hours and non-work hours.
