@@ -15,6 +15,26 @@ This API retrieves information about components managed by eG Manager, grouped b
 
 For detailed usage instructions and examples, please refer to the [[eg orchestration showcomponents groupByExternalAgent]] page.
 
+== Analytics API ==
+
+=== Group Components by External Agent ===
+'''Endpoint:''' /{version}/eg/analytics/capacity/percentile
+
+This API retrieves the percentile of the preferred metrics of a test of a component managed by eG Manager, filtered by:
+
+* Start Date (yyyy-MM-dd format)
+* End Date (yyyy-MM-dd format)
+* Start hour (0 ~ 23 hours)
+* End hour (0 ~ 23 hours)
+* startMinute (0 ~ 59 minutes)
+* endMinute (0 ~ 59 minutes)
+* startDay (0 ~ 6 for Sunday ~ Saturday)
+* endDay (0 ~ 6 for Sunday ~ Saturday)
+* percentile (preferred percentile Eg., 95)
+
+
+For detailed usage instructions and examples, please refer to the [[eg analytics capacity percentile]] page.
+
 == Getting Started ==
 
 To begin using the eg-extended-api:
