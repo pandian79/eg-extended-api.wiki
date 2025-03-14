@@ -13,7 +13,7 @@ This API retrieves information about components managed by eG Manager, grouped b
 * View components organized by their associated external agents
 * Access detailed information about each component and agent
 
-For detailed usage instructions and examples, please refer to the [[eg-orchestration-showcomponents-groupByExternalAgent]] page.
+For detailed usage instructions and examples, please refer to the [[eg orchestration showcomponents groupByExternalAgent]] page.
 
 == Getting Started ==
 
